@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000558-C48C-GreedySidonSequenceNearSquareRootCountingBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "467f3bdc8e0ec80940847e62f5be21c6367f2b6e21bdb11b28f0bd0717cf55c4",
+      "source": {
+        "revision": "e8ac2ff3268ff2788edcd1a3a6269dee3feb2364",
+        "path": "README.md",
+        "sha256": "86b0e6e23387e62bd18c6c3fcc91d5e7a80b62b1a0a603226be265e124fa08d1",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Printed p. 53 (PDF p. 49), opening paragraph, the particular upper-bound question on the sequence terms. The recurrence is defined in items (i) and (ii) at the foot of printed p. 52 (PDF p. 48).",
+        "prior_credit": "Erdős and Graham posed the term-growth question. Erdős Problems gives the equivalent counting form, also recorded in Formal Conjectures."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does the greedy Sidon sequence satisfy the following counting bound? For every real $\\varepsilon>0$, are there a real $c_\\varepsilon>0$ and a positive integer $N_\\varepsilon$ such that every integer $N\\ge N_\\varepsilon$ satisfies\n\n$$\\bigl|A\\cap\\{1,\\ldots,N\\}\\bigr|\\ge c_\\varepsilon N^{1/2-\\varepsilon}\\,?$$\n\nThe original question asks equivalently whether $a_n=O_\\eta(n^{2+\\eta})$ as $n\\to\\infty$ for every $\\eta>0$.",
+          "title": "Erdős Problem 340, Part I — Near-square-root growth of the greedy Sidon sequence",
+          "value": "A formal target fixes the exponent loss and the dependence of the positive constant and cutoff on that loss."
+        },
+        "zh": {
+          "statement": "贪心 Sidon 序列是否满足以下计数下界？对每个实数 $\\varepsilon>0$，是否存在实数 $c_\\varepsilon>0$ 和正整数 $N_\\varepsilon$，使每个整数 $N\\ge N_\\varepsilon$ 都满足\n\n$$\\bigl|A\\cap\\{1,\\ldots,N\\}\\bigr|\\ge c_\\varepsilon N^{1/2-\\varepsilon}\\,?$$\n\n书中的等价提问是：对每个 $\\eta>0$，当 $n\\to\\infty$ 时是否有 $a_n=O_\\eta(n^{2+\\eta})$？",
+          "title": "Erdős 问题 340 第一部分：贪心 Sidon 序列的近平方根计数下界",
+          "value": "形式化目标明确了指数损失，并允许正下界常数和起始截点随指数损失而变。"
+        }
+      }
+    }
+  }
 }
